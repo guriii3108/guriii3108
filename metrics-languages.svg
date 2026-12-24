@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="198.06356950067348" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="198.06356950067348" y="0" width="142.64205344894506" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="340.7056229496186" y="0" width="77.96365713538003" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="418.6692800849986" y="0" width="41.33071991500141" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="197.44830242940535" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="197.44830242940535" y="0" width="143.6278980179912" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="341.07620044739656" y="0" width="77.72146988654892" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="418.79767033394546" y="0" width="41.202329666054496" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -36,7 +36,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>43.06%</div>
+                                <div>42.92%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -47,7 +47,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>16.95%</div>
+                                <div>16.9%</div>
                             </small>
                         </div>
                     </section>
@@ -60,7 +60,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>31.01%</div>
+                                <div>31.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -71,7 +71,7 @@
                                 NSIS
                             </div>
                             <small>
-                                <div>8.98%</div>
+                                <div>8.96%</div>
                             </small>
                         </div>
                     </section>
